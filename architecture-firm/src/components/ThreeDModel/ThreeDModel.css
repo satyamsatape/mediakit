@@ -1,0 +1,46 @@
+.three-d-section {
+  padding: 100px 0;
+  background: #fafafa;
+}
+
+.three-d-content {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.three-d-content .section-description {
+  font-size: 1.1rem;
+  color: #666;
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.three-d-container {
+  height: 500px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1a1a1a;
+  position: relative;
+}
+
+.three-d-canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+@media (max-width: 768px) {
+  .three-d-section {
+    padding: 60px 0;
+  }
+
+  .three-d-container {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .three-d-container {
+    height: 280px;
+  }
+}
