@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"],
+    "paths": {
+      "@mediakit/media-core": ["../../packages/media-core/src"],
+      "@mediakit/media-react": ["../../packages/media-react/src"],
+      "@mediakit/media-ui-react": ["../../packages/media-ui-react/src"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}

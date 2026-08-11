@@ -1,0 +1,13 @@
+{
+  "name": "mediakit",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace @mediakit/web",
+    "build": "npm run build --workspace @mediakit/web",
+    "test": "node --test packages/media-core/test/*.test.mjs",
+    "typecheck": "tsc -p packages/media-core --noEmit && tsc -p packages/media-react --noEmit && tsc -p packages/media-ui-react --noEmit && tsc -p apps/web --noEmit"
+  },
+  "devDependencies": { "typescript": "^5.6.3" }
+}
